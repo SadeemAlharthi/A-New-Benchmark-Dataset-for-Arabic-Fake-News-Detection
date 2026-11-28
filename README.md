@@ -12,6 +12,11 @@ One of the problems faced concerning Arabic fake news detection is the scarcity 
 - We used query texts to be given to the API to limit the stream of tweets got for each real and fake news post.
 
 - The [id_tweets.txt](https://github.com/SadeemAlharthi/A-New-Benchmark-Dataset-for-Arabic-Fake-News-Detection/blob/main/Dataset) file contains a collection of AFNT tweets IDs only, and the [id_label_tweets.csv](https://github.com/SadeemAlharthi/A-New-Benchmark-Dataset-for-Arabic-Fake-News-Detection/blob/main/Dataset) file contains the dataset of already annotated tweets ids.
+
+- The [AFNT_Dataset.csv](https://github.com/SadeemAlharthi/A-New-Benchmark-Dataset-for-Arabic-Fake-News-Detection/blob/main/Dataset) file contains the 5,165 labeled tweets used in the experiments.
+  - target_label: 0 = fake, 1 = truth.
+  - full_text is the tweet text after preprocessing (punctuation, emojis, URLs, mentions, and stop-words removed; letters normalized).
+  - The numeric features (display_text_range = tweet length, retweet_count, favorite_count, nbr_url, and the user counts) are min-max scaled to the range 0 to 1.
  
 - For retrieving, the full object of the tweets consider the following tools [Hydrator](https://github.com/DocNow/hydrator) and [Twarc](https://github.com/DocNow/twarc).
 
@@ -24,7 +29,7 @@ The following statistics is from Tweets colected for nine-month between 1 Octobe
 - The Number of Truth news: 2,887
 - The Number of unique words: 90,017
 - The Number of unique users: 3,931
-- The Number of tweets with geolocation:  2,742
+- The Number of tweets with a user-provided profile location: 2,742
 
 # Guideline to Hydrate
 
@@ -43,7 +48,7 @@ To use Hydrator follow the instructions in the [Hydrator GitHub repository](http
 
 # Licensing
 
-This dataset is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Public License [(CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).By using this dataset, you agree to the terms of the [LICENSE](https://github.com/SadeemAlharthi/A-New-Benchmark-Dataset-for-Arabic-Fake-News-Detection/blob/main/LICENSE.txt), and to all [Twitter’s Terms of Service](https://developer.twitter.com/en/developer-terms/agreement-and-policy)
+This dataset is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Public License [(CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).By using this dataset, you agree to the terms of the [LICENSE](https://github.com/SadeemAlharthi/A-New-Benchmark-Dataset-for-Arabic-Fake-News-Detection/blob/main/LICENSE.txt), and to all [Twitter's Terms of Service](https://developer.twitter.com/en/developer-terms/agreement-and-policy)
 
 # Contact
 
